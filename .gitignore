@@ -43,3 +43,6 @@ subtitle_ocr_raw.json
 /main.js
 /renderer.js
 /transcribe.py
+
+# 便携 Python 运行时：构建脚本现备，不入库（2026-11-27 清理）
+windows/python-embed/
